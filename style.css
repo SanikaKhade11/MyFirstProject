@@ -1,0 +1,141 @@
+.header{
+    height: 55px;
+    width: 100%;
+    background-color: blue;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 65%;
+}
+.left{
+    height: 55px;
+    width: 15%;
+    /* border: 1px solid white; */
+    display: flex;
+    align-items: center;
+}
+.logo{
+    height: 40px;
+}
+.right{
+    height: 55px;
+    width: 15%;
+    /* border: 1px solid white; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+.right #btn1{
+    width: 80px;
+    height: 35px;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 25px;
+    color: red;
+}
+.right #btn2{
+    width: 100px;
+    height: 35px;
+    background-color: orangered;
+    border: 1px solid orangered;
+    border-radius: 10px;
+    color: white;
+}
+.nav{
+    height: 45px;
+    width: 100%;
+    background-color: orange;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+.link{
+    color: white;
+    text-decoration: none;
+}
+.banner-img{
+    width: 100%;
+    height: 400px;
+}
+.main-section{
+    width: 100%;
+    height: 400px;
+    background-color: rgb(221,220,220);
+}
+.main-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    background-color: white;
+}
+.main-box img{
+    width: 100%;
+    height: 250px;
+}
+
+.footer{
+    height: 350px;
+    width: 100%;
+    background-color: purple;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;   /* gap:2%*/
+}
+.box{
+    height: 300px;
+    width: 30%;
+    /* border: 1px solid white; */
+}
+.footer-header{
+    color: white;
+    text-align: center;
+}
+
+.footer-link{
+    color: white;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    
+}
+
+/* login form css start */
+.login-page{
+    border: 3px solid purple;
+    width: 30%;
+    margin: 200px auto;
+    padding: 20px;
+}
+
+.login-page button{
+    width: 100px;
+    height: 40px;
+    background-color: orangered;
+    color: white;
+    border: 1px solid orangered;
+    border-radius: 15px;
+}
+
+/* login form css end */
+/* register page css start */
+.register-page{
+    border: 3px solid purple;
+    padding: 15px;
+    width: 30%;
+    margin: 200px auto;
+}
+.register-page button{
+    width: 100px;
+    height: 40px;
+    background-color: blue;
+    color: white;
+    border: 1px solid blue;
+    border-radius: 15px;
+}
+/* register page css end */
